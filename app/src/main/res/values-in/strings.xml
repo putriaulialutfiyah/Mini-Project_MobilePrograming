@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Stay Hydrated</string>
+    <string name="subtitle">Hitung kebutuhan air harianmu</string>
+
+    <string name="label_weight">Berat Badan</string>
+    <string name="hint_weight">Masukkan berat badan</string>
+    <string name="label_activity">Tingkat Aktivitas</string>
+    <string name="activity_light">Ringan</string>
+    <string name="activity_moderate">Sedang</string>
+    <string name="activity_heavy">Berat</string>
+    <string name="btn_calculate">Hitung</string>
+
+    <string name="result_title">Hasil Perhitungan</string>
+    <string name="result_label">Kebutuhan Air Harianmu</string>
+    <string name="info_activity">Tingkat Aktivitas</string>
+    <string name="info_glasses"> </string>
+    <string name="info_glasses_unit">gelas (250 ml)</string>
+    <string name="tips_text">Tetap terhidrasi sepanjang hari! Sebarkan asupan airmu secara merata dan minum segelas air sebelum setiap makan.</string>
+    <string name="btn_share">Bagikan Hasil</string>
+    <string name="btn_back">Kembali</string>
+
+    <string name="image_water_desc">Tubuh manusia sebagian besar terdiri dari air, yang berperan vital dalam berbagai proses biologis. Mulai dari mengatur suhu tubuh, melumasi sendi, hingga mengangkut nutrisi serta membuang limbah, semua membutuhkan air. Oleh karena itu, menjaga asupan cairan yang memadai setiap hari sangat krusial.
+
+\n\nRekomendasi umum untuk orang dewasa adalah mengonsumsi sekitar 2 liter air putih per hari. Jumlah ini sering disederhanakan menjadi 8 gelas berukuran 250 ml. Angka ini merupakan panduan awal yang baik untuk sebagian besar individu dewasa dalam kondisi normal.
+
+\n\nPenting untuk diingat bahwa rekomendasi umum ini dapat berubah. Kebutuhan cairan tubuh sangat individual. Beberapa faktor dapat meningkatkan atau bahkan membatasi jumlah air yang sebaiknya dikonsumsi oleh seseorang.
+</string>
+
+    <string name="share_subject">Kebutuhan Air Harianku</string>
+    <string name="share_via">Bagikan via</string>
+    <string name="share_text">💧 Kebutuhan Air Harianku 💧\n\nJumlah: %1$d ml (%.1f liter)\nAktivitas: %3$s\n\nDihitung dengan Aplikasi Stay Hydrated</string>
+</resources>

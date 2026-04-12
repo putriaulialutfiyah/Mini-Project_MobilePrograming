@@ -1,4 +1,4 @@
-package com.putri0010.miniproject.ui.theme
+package com.putri0010.miniproject.ui.theme.theme
 
 import androidx.compose.ui.graphics.Color
 

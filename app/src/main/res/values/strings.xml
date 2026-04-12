@@ -1,3 +1,34 @@
 <resources>
-    <string name="app_name">Mini Project</string>
+    <string name="app_name">Stay Hydrated</string>
+    <string name="subtitle">Calculate your daily water needs</string>
+
+    <string name="label_weight">Body Weight</string>
+    <string name="hint_weight">Enter weight</string>
+    <string name="label_activity">Activity Level</string>
+    <string name="activity_light">Light</string>
+    <string name="activity_moderate">Moderate</string>
+    <string name="activity_heavy">Heavy</string>
+    <string name="btn_calculate">Calculate</string>
+
+    <string name="result_title">Your Result</string>
+    <string name="result_label">Daily Water Requirement</string>
+    <string name="info_activity">Activity Level</string>
+    <string name="info_glasses"> </string>
+    <string name="info_glasses_unit">glasses (250 ml)</string>
+    <string name="tips_text">Stay hydrated throughout the day! Spread your water intake evenly and drink a glass before each meal.</string>
+
+    <string name="btn_share">Share Result</string>
+    <string name="btn_back">Back</string>
+
+    <string name="image_water_desc">Tubuh manusia sebagian besar terdiri dari air, yang berperan vital dalam berbagai proses biologis. Mulai dari mengatur suhu tubuh, melumasi sendi, hingga mengangkut nutrisi serta membuang limbah, semua membutuhkan air. Oleh karena itu, menjaga asupan cairan yang memadai setiap hari sangat krusial.
+
+\n\nRekomendasi umum untuk orang dewasa adalah mengonsumsi sekitar 2 liter air putih per hari. Jumlah ini sering disederhanakan menjadi 8 gelas berukuran 250 ml. Angka ini merupakan panduan awal yang baik untuk sebagian besar individu dewasa dalam kondisi normal.
+
+\n\nPenting untuk diingat bahwa rekomendasi umum ini dapat berubah. Kebutuhan cairan tubuh sangat individual. Beberapa faktor dapat meningkatkan atau bahkan membatasi jumlah air yang sebaiknya dikonsumsi oleh seseorang.
+
+</string>
+
+    <string name="share_subject">My Daily Water Needs</string>
+    <string name="share_via">Share via</string>
+    <string name="share_text">My Daily Water Needs Amount: %1$d ml (%2$.1f liters) Activity: %3$sCalculated with Stay Hydrated App</string>
 </resources>
