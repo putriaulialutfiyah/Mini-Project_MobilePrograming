@@ -168,7 +168,8 @@ fun ScreenContent(modifier: Modifier = Modifier, navController: NavHostControlle
                     Screen.Result.createRoute(result)
                 )
             },
-            modifier = Modifier.fillMaxWidth()
+            modifier = Modifier.padding(top = 8.dp),
+            contentPadding = PaddingValues(horizontal = 32.dp, vertical = 16.dp)
         ) {
             Text(stringResource(R.string.btn_calculate))
         }
