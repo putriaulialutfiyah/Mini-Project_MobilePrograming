@@ -26,6 +26,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import com.putri0010.miniproject.R
 import com.putri0010.miniproject.navigation.Screen
+import com.putri0010.miniproject.navigation.SharedData
 import com.putri0010.miniproject.ui.theme.theme.MiniProjectTheme
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -153,23 +154,21 @@ fun ScreenContent(modifier: Modifier = Modifier, navController: NavHostControlle
         Button(
             onClick = {
 
-                weightError = weight.isEmpty() || weight == "0"
-                if (weightError) return@Button
+                val inputWeight = weight.toIntOrNull()
+                if (inputWeight == null || inputWeight == 0) {
+                    weightError = true
+                } else {
+                    weightError = false
+                    val factor = when (selectedActivity) {
+                        activityOptions[0] -> 30
+                        activityOptions[1] -> 35
+                        else -> 40
+                    }
 
-                val factor = when (selectedActivity) {
-                    activityOptions[0] -> 30
-                    activityOptions[1] -> 35
-                    else -> 40
+                    SharedData.air = inputWeight * factor
+                    navController.navigate(Screen.Result.route)
                 }
-
-                val result = weight.toInt() * factor
-
-                navController.navigate(
-                    Screen.Result.createRoute(result)
-                )
-            },
-            modifier = Modifier.padding(top = 8.dp),
-            contentPadding = PaddingValues(horizontal = 32.dp, vertical = 16.dp)
+            }
         ) {
             Text(stringResource(R.string.btn_calculate))
         }

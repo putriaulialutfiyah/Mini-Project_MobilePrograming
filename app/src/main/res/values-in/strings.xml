@@ -27,6 +27,5 @@
 </string>
 
     <string name="share_subject">Kebutuhan Air Harianku</string>
-    <string name="share_via">Bagikan via</string>
-    <string name="share_text">💧 Kebutuhan Air Harianku 💧\n\nJumlah: %1$d ml (%.1f liter)\nAktivitas: %3$s\n\nDihitung dengan Aplikasi Stay Hydrated</string>
+    <string name="share_text">Kebutuhan Air Minum \n\nJumlah: %1$d ml \n(%2$s liters) \nAktivitas: %3$s \nDihitung oleh Stay Hydrated App</string>
 </resources>

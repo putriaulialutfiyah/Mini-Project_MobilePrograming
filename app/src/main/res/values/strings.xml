@@ -29,6 +29,5 @@
 </string>
 
     <string name="share_subject">My Daily Water Needs</string>
-    <string name="share_via">Share via</string>
-    <string name="share_text">My Daily Water Needs Amount: %1$d ml (%2$.1f liters) Activity: %3$sCalculated with Stay Hydrated App</string>
+    <string name="share_text">My Daily Water Needs Amount: %1$d ml \n(%2$s liters) \nActivity: %3$s \nCalculated with Stay Hydrated App</string>
 </resources>

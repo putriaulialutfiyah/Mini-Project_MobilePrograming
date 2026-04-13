@@ -20,9 +20,8 @@ fun NavGraph(navController: NavHostController = rememberNavController()) {
             MainScreen(navController)
         }
 
-        composable(Screen.Result.route) { backStackEntry ->
-            val air = backStackEntry.arguments?.getString("air")?.toIntOrNull() ?: 0
-            ResultScreen(navController, air)
+        composable(Screen.Result.route) {
+            ResultScreen(navController, SharedData.air)
         }
 
         composable(Screen.About.route) {
