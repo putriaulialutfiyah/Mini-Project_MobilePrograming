@@ -77,11 +77,6 @@ fun AboutScreen(navController : NavHostController) {
                 textAlign = TextAlign.Justify
             )
         }
-
-//        Text(
-//            text = stringResource(R.string.image_water_desc),
-//            modifier = Modifier.padding(innerPadding).padding(16.dp)
-//        )
     }
 }
 
